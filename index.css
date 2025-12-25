@@ -1,0 +1,1065 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Antonio;
+}
+
+h1,
+p,
+a,
+h3,
+h2 {
+    font-family: DM Sans;
+}
+
+:root {
+    --color-text: #e1fe6b;
+    --bg-color: #ffb3e3;
+    --White: white;
+}
+
+.main-header {
+    width: 100%;
+    border-bottom: 2px solid var(--color-text);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--bg-color);
+    flex-wrap: wrap;
+}
+
+.header-img {
+    height: 100px;
+    width: 120px;
+}
+
+.header-img img {
+    height: 100%;
+    width: 100%;
+}
+
+nav {
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-size: 27px;
+    font-family: Antonio;
+}
+
+.div-follow {
+    width: 100%;
+    display: flex;
+    padding-top: 20px;
+    justify-content: center;
+    background-color: var(--bg-color);
+}
+
+.follow-left {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 250px 0 300px 0;
+    gap: 10px;
+}
+
+.follow-left h1 {
+    font-size: 58px;
+    font-weight: bold;
+    color: var(--White);
+}
+
+.follow-left p {
+    font-size: 28px;
+    padding-bottom: 30px;
+    font-weight: 500;
+    color: var(--White);
+}
+
+.follow-left a {
+    padding: 10px 50px;
+    border: 1px solid black;
+    background-color: var(--color-text);
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    border-radius: 50px;
+}
+
+.follow-right {
+    width: 50%;
+    background-image: url('glass.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+/* right diet */
+.main-diet {
+    width: 100%;
+    display: flex;
+    background-color: var(--color-text);
+    justify-content: center;
+}
+
+.diet-left {
+    width: 50%;
+    background-image: url('flower.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.diet-right {
+    width: 40%;
+    padding: 250px 0 200px 0;
+    text-align: center;
+}
+
+.diet-right h1 {
+    font-size: 63px;
+    font-weight: 900;
+    padding: 0 100px 0 100px;
+    line-height: 60px;
+}
+
+.diet-right h2 {
+    font-size: 40px;
+}
+
+.diet-right p {
+    font-size: 25px;
+    padding: 15px 100px 35px 110px;
+    text-align: center;
+}
+
+.diet-right a {
+    padding: 18px 50px;
+    border: 1px solid black;
+    background-color: var(--bg-color);
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    border-radius: 50px;
+}
+
+/* NUTRITIONISTS */
+.main-nutritionsts {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.nutritionsts-left {
+    width: 50%;
+}
+
+.nutritionsts-left h1 {
+    padding: 150px 90px 0 110px;
+    text-align: left;
+    font-size: 40px;
+}
+
+.nutritionsts-left p {
+    font-size: 25px;
+    padding: 10px 40px 0 110px;
+    margin: 0 0 50px 0;
+}
+
+.nutritionsts-right {
+    height: 500px;
+    width: 50%;
+    background-image: url('fruit.png');
+    background-position: center;
+    background-size: cover;
+    margin: 100px;
+}
+
+.nutritionsts-left a {
+    padding: 18px 50px;
+    border: 1px solid black;
+    background-color: var(--color-text);
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    border-radius: 50px;
+    margin-left: 100px;
+}
+
+/* Our professionals */
+.main-professional {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+}
+
+.main-professional h1 {
+    font-size: 70px;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.professional-inner {
+    display: flex;
+    gap: 5px;
+    height: 70vh;
+}
+
+.professional-img1 {
+    background-image: url('food.jpg');
+    background-position: center;
+    background-size: cover;
+    flex: 1;
+}
+
+.professional-img2 {
+    background-image: url('girl.jpg');
+    background-position: center;
+    background-size: cover;
+    flex: 1;
+}
+
+.professional-img3 {
+    background-image: url('hand.jpg');
+    background-position: center;
+    background-size: cover;
+    flex: 1;
+}
+
+.pro-div1 {
+    font-size: 25px;
+    border: 1px solid black;
+    background-color: var(--bg-color);
+    border-radius: 25px;
+    text-align: center;
+    margin: 300px 20px 0 20px;
+}
+
+.pro-div1 p {
+    padding: 20px 90px 20px 70px;
+}
+
+.pro-div2 {
+    font-size: 25px;
+    border: 1px solid black;
+    background-color: var(--color-text);
+    border-radius: 25px;
+    margin: 300px 20px 0 20px;
+}
+
+.pro-div2 p {
+    padding: 40px 0 40px 80px;
+}
+
+.pro-div3 {
+    font-size: 25px;
+    border: 1px solid black;
+    background-color: var(--bg-color);
+    border-radius: 25px;
+    margin: 300px 20px 0 20px;
+}
+
+.pro-div3 p {
+    padding: 40px 90px 40px 70px;
+}
+
+/* provide */
+.main-provide {
+    width: 100%;
+    text-align: center;
+}
+
+.main-provide h1 {
+    text-align: center;
+    font-size: 60px;
+}
+
+.main-provide p {
+    text-align: center;
+    font-size: 25px;
+}
+
+.provide-inner {
+    width: 100%;
+    display: flex;
+    flex: 1;
+    padding: 100px;
+}
+
+.provide-text1 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.provide-text1 h2 {
+    padding: 9px 100px 0 100px;
+}
+
+.provide-text1 p {
+    padding: 9px 80px 9px 80px;
+    font-size: 20px;
+}
+
+.tick1 {
+    height: 50px;
+    width: 50px;
+    background-image: url('tick.png');
+    background-position: center;
+    background-size: cover;
+    align-self: center;
+}
+
+.provide-text2 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.provide-text2 h2 {
+    padding: 9px 100px 0 100px;
+}
+
+.provide-text2 p {
+    padding: 9px 80px 9px 80px;
+    font-size: 20px;
+}
+
+.tick2 {
+    height: 50px;
+    width: 50px;
+    background-image: url('tick.png');
+    background-position: center;
+    background-size: cover;
+    align-self: center;
+}
+
+.provide-text3 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.provide-text3 h2 {
+    padding: 9px 100px 0 100px;
+}
+
+.provide-text3 p {
+    padding: 9px 80px 9px 80px;
+    font-size: 20px;
+}
+
+.tick3 {
+    height: 50px;
+    width: 50px;
+    background-image: url('tick.png');
+    background-position: center;
+    background-size: cover;
+    align-self: center;
+}
+
+/* work */
+.main-work {
+    display: flex;
+    width: 100%;
+    background-color: var(--color-text);
+}
+
+.work-left {
+    width: 45%;
+    padding: 150px 0 150px 0;
+}
+
+.work-left h1 {
+    padding: 50px 0 0 150px;
+    font-size: 50px;
+}
+
+.work-left h2 {
+    padding: 30px 0 0 150px;
+    font-size: 30px;
+}
+
+.work-left p {
+    padding: 15px 50px 50px 150px;
+    font-size: 20px;
+}
+
+.work-left a {
+    padding: 18px 50px;
+    border: 1px solid black;
+    background-color: var(--bg-color);
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    border-radius: 50px;
+    margin-left: 145px;
+}
+
+.work-right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.work-img {
+    height: 60vh;
+    width: 50%;
+    border: 1px solid black;
+    background-image: url('lemon.jpg');
+    background-position: center;
+    background-size: cover;
+    border-radius: 200px 200px 0 0;
+}
+
+.main-record {
+    width: 100%;
+    background-image: url('leave.jpg');
+    background-position: center;
+    background-size: cover;
+    padding: 50px;
+
+}
+
+/* record */
+.main-record h1 {
+    text-align: center;
+    padding-top: 50px;
+    font-size: 60px;
+}
+
+.record {
+    display: flex;
+    width: 100%;
+    gap: 60px;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    align-items: center;
+}
+
+.record1 {
+    border: 1px solid black;
+    font-size: 18px;
+    padding: 60px 10px 30px 30px;
+    background-color: var(--color-text);
+    border-radius: 10%;
+}
+
+.record1 h2 {
+    margin-top: 30px;
+}
+
+/* get */
+.main-get {
+    width: 100%;
+    display: flex;
+    background-color: var(--bg-color);
+}
+
+.get-left {
+    width: 50%;
+    height: 100vh;
+    background-image: url('towel.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.get-right {
+    margin: 90px;
+}
+
+.get-right h1 {
+    font-size: 55px;
+}
+
+.get-right p {
+    font-size: 20px;
+}
+
+.get-right h3 {
+    font-size: 25px;
+}
+
+/* medai quaries */
+@media screen and (max-width:600px) {
+    .main-header {
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    /* follow */
+    .div-follow {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    .follow-left {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    .follow-right {
+        height: 70vh;
+        width: 100%;
+    }
+
+    /* diet */
+    .main-diet {
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+
+    .diet-left {
+        height: 80vh;
+        width: 100%;
+    }
+
+    .diet-right {
+        padding: 10px 0 50px 0;
+        width: 100%;
+    }
+
+    .diet-right h1 {
+        padding: 0;
+        font-size: 30px;
+    }
+
+    .diet-right p {
+        padding: 0 0 30px 0;
+    }
+
+    .diet-right a {
+        padding: 10px;
+    }
+
+    /* nutritionsts */
+    .main-nutritionsts {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .nutritionsts-left {
+        width: 100%;
+    }
+
+    .nutritionsts-left h1 {
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .nutritionsts-left p {
+        padding: 0;
+    }
+
+    .nutritionsts-left a {
+        margin: 0;
+    }
+
+    .nutritionsts-right {
+        width: 100%;
+        margin: 50px 0 0 0;
+    }
+
+    /* professional */
+    .main-professional h1 {
+        font-size: 30px;
+        padding-bottom: 20px;
+    }
+
+    .professional-inner {
+        flex-direction: column;
+        height: 150vh;
+        gap: 5px;
+    }
+
+    .pro-div1 {
+        margin-bottom: 10px;
+    }
+
+    .pro-div1 p {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    .pro-div2 {
+        margin-bottom: 10px;
+    }
+
+    .pro-div2 p {
+        font-size: 17px;
+        padding: 15px 0 10px 9px;
+        text-align: center;
+    }
+
+    .pro-div3 {
+        margin-bottom: 10px;
+    }
+
+    .pro-div3 p {
+        font-size: 17px;
+        padding: 15px 0 15px 9px;
+        text-align: center;
+    }
+
+    /* provide */
+    .main-provide {
+        padding-top: 50px;
+    }
+
+    .main-provide h1 {
+        font-size: 30px;
+        padding-top: 40px;
+    }
+
+    .main-provide P {
+        font-size: 22px;
+    }
+
+    .provide-inner {
+        padding: 50px;
+        flex-direction: column;
+    }
+
+    .provide-text1 h2 {
+        padding: 0;
+    }
+
+    .provide-text1 p {
+        padding: 0;
+    }
+
+    .provide-text2 {
+        margin-top: 30px;
+    }
+
+    .provide-text2 h2 {
+        padding: 0;
+    }
+
+    .provide-text2 p {
+        padding: 0;
+    }
+
+    .provide-text3 {
+        margin: 30px;
+    }
+
+    .provide-text3 h2 {
+        padding: 0;
+    }
+
+    .provide-text3 p {
+        padding: 0;
+    }
+
+    /* work */
+    .main-work {
+        flex-direction: column;
+    }
+
+    .work-left {
+        width: 100%;
+        padding: 50px 0 52px 0;
+        text-align: center;
+    }
+
+    .work-left h1 {
+        padding: 0;
+        font-size: 35px;
+    }
+
+    .work-left h2 {
+        padding: 0;
+        font-size: 25px;
+    }
+
+    .work-left p {
+        padding: 10px 0 30px 0;
+    }
+
+    .work-left a {
+        margin: 0;
+    }
+
+    .work-right {
+        width: 100%;
+        margin: 0;
+    }
+
+    .work-img {
+        width: 60%;
+        height: 50vh;
+        margin-bottom: 30px
+    }
+
+    /* record */
+    .main-record h1 {
+        padding-top: 70px;
+        font-size:40px;
+    }
+
+    .record {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    .record1 {
+        font-size: 15px;
+        padding: 30px 10px 20px 20px;
+    }
+
+    /* get */
+    .main-get {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .get-left {
+        width: 100%;
+        height: 80vh;
+    }
+
+    .get-right {
+        margin: 20px 30px 20px 30px;
+    }
+
+    .get-right h1 {
+        font-size: 40px;
+    }
+}
+
+/* 600 to 900 */
+@media screen and (min-width:601px) and (max-width:900px) {
+
+    /* follow */
+    .follow-left {
+        text-align: center;
+        padding: 100px 0 100px 0;
+    }
+
+    .follow-left h1 {
+        font-size: 48px;
+    }
+
+    .div-follow {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    /* diet */
+    .main-diet {
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+
+    .diet-left {
+        height: 90vh;
+        width: 100%;
+    }
+
+    .diet-right {
+        padding: 100px 0 100px 0;
+        width: 100%;
+    }
+
+    .diet-right h1 {
+        padding: 20px 0 10px 0;
+        font-size: 55px;
+    }
+
+    .diet-right h2 {
+        padding-bottom: 10px;
+    }
+
+    .diet-right p {
+        padding: 0 0 50px 0;
+    }
+
+    /* nutritionsts */
+    .main-nutritionsts {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .nutritionsts-left {
+        width: 100%;
+        padding: 100px 0 50px 0;
+    }
+
+    .nutritionsts-left h1 {
+        padding: 0 0 10px 0;
+        text-align: center;
+    }
+
+    .nutritionsts-left p {
+        padding: 0;
+    }
+
+    .nutritionsts-left a {
+        margin: 0;
+    }
+
+    .nutritionsts-right {
+        width: 100%;
+        margin: 50px 0 0 0;
+    }
+
+    /* professional */
+    .professional-inner {
+        flex-direction: column;
+        height: 200vh;
+    }
+
+    .professional-img1 {
+        width: 80%;
+        align-self: center;
+    }
+
+    .professional-img2 {
+        width: 80%;
+        align-self: center;
+    }
+
+    .professional-img3 {
+        width: 80%;
+        align-self: center;
+    }
+
+    .pro-div1 {
+        margin-top: 450px;
+    }
+
+    .pro-div2 {
+        margin-top: 450px;
+    }
+
+    .pro-div3 {
+        margin-top: 450px;
+    }
+
+    .pro-div2 p {
+        text-align: center;
+        padding: 20px 90px 20px 70px;
+    }
+
+    .pro-div3 p {
+        text-align: center;
+        padding: 20px 90px 20px 70px;
+    }
+
+    .provide-inner {
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    /* work */
+    .main-work {
+        flex-direction: column;
+    }
+
+    .work-left {
+        padding: 30px 0 50px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .work-left h1 {
+        padding: 0;
+    }
+
+    .work-left h2 {
+        padding: 0;
+    }
+
+    .work-left p {
+        padding: 20px 0 40px 0;
+    }
+
+    .work-left a {
+        margin: 0;
+    }
+
+    .work-right {
+        width: 100%;
+    }
+
+    .work-img {
+        width: 50%;
+        margin-bottom: 35px;
+    }
+
+    /* record */
+    .main-record {
+        height: 100%;
+    }
+
+    .main-record h1 {
+        font-size: 45px;
+    }
+
+    .record {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .record1 {
+        font-size: 15px;
+        width: 50%;
+    }
+
+    .main-get {
+        flex-direction: column;
+    }
+
+    .get-left {
+        width: 100%;
+    }
+
+    .get-right {
+        text-align: center;
+        margin: 50px;
+    }
+}
+
+/* 900 to 1200 */
+@media screen and (min-width:901px) and (max-width:1200px) {
+
+    /* follow */
+    .follow-left {
+        padding-right: 10px;
+    }
+
+    .follow-left h1 {
+        font-size: 40px;
+    }
+
+    .follow-left p {
+        font-size: 20px;
+    }
+
+    /* diet */
+    .diet-right {
+        width: 50%;
+        padding: 50px 0 100px 0;
+    }
+
+    .diet-right h1 {
+        font-size: 40px;
+        padding: 0;
+        line-height: 40px;
+    }
+
+    /* nutritionsts */
+    .nutritionsts-left h1 {
+        padding: 120px 0 0 30px;
+        font-size: 38px;
+        text-align: center;
+    }
+
+    .nutritionsts-left p {
+        font-size: 21px;
+        padding: 15px 0 0 90px;
+    }
+
+    .nutritionsts-left a {
+        margin-left: 60px;
+        padding: 20px;
+    }
+
+    /* professional */
+    .professional-inner {
+        height: 100%;
+    }
+
+    .pro-div1 {
+        margin-bottom: 15px;
+    }
+
+    .pro-div1 p {
+        padding: 10px;
+    }
+
+    .pro-div2 p {
+        padding: 20px 5px 20px 5px;
+    }
+
+    .pro-div3 p {
+        padding: 20px 5px 20px 5px;
+    }
+
+    /* /provide */
+    .provide-inner {
+        padding: 0;
+        margin-top: 30px;
+    }
+
+    .provide-text1 h2 {
+        padding: 0;
+    }
+
+    .provide-text1 p {
+        padding: 9px 40px;
+    }
+
+    .provide-text2 h2 {
+        padding: 0;
+    }
+
+    .provide-text2 p {
+        padding: 15px;
+    }
+
+    .provide-text3 {
+        padding: 0;
+    }
+
+    .provide-text3 p {
+        padding: 5px 10px 20px 10px;
+
+    }
+
+    /* work */
+    .work-img {
+        height: 60%;
+        width: 60%;
+    }
+.work-left{
+    text-align: center;
+}
+    .work-left h1 {
+        padding:40px 0 0 85px;
+        font-size:40px;
+    }
+    .work-left h2 {
+    padding: 10px 0 0 85px;
+}
+.work-left p {
+    padding: 15px 50px 50px 85px;
+}
+.work-left a{
+    margin:0 ;
+}
+/* record */
+.main-record{
+    padding: 50px;
+}
+
+}
